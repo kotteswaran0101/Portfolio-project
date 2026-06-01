@@ -324,8 +324,8 @@ z-index: 0;
 }
 .htmlogtxt{
     position: absolute;
-    top: 20PX;
-    LEFT:480PX
+    top: 20px;
+    right: 30px;
     
 }
 
@@ -839,4 +839,318 @@ color: gray;
     color: rgb(0, 0, 0);
   
   
+}
+
+/* ====================================================
+   RESPONSIVE MEDIA QUERIES (OVERRIDING DESKTOP STYLES)
+   ==================================================== */
+
+/* Breakpoint for Large/Medium Tablets (max-width: 1024px) */
+@media (max-width: 1024px) {
+    /* Home Section adjustments */
+    .txt1 {
+        font-size: 50px !important;
+    }
+    .txt2 {
+        font-size: 32px !important;
+    }
+    .content1 {
+        line-height: 55px !important;
+    }
+    .circle {
+        width: 300px !important;
+        height: 300px !important;
+    }
+
+    /* About Section adjustments */
+    .aboutlft {
+        padding: 50px !important;
+    }
+    .aboutryt {
+        padding: 80px !important;
+    }
+    .oval {
+        width: 320px !important;
+        height: 320px !important;
+        top: 50px !important;
+    }
+    .img22 {
+        width: 440px !important;
+        height: 480px !important;
+        bottom: 40px !important;
+    }
+
+    /* Tools Section cards layout grid */
+    .alllogos {
+        grid-template-columns: repeat(4, 1fr) !important;
+        gap: 15px !important;
+    }
+    .card {
+        width: 100% !important;
+        max-width: 210px !important;
+        height: 160px !important;
+        margin: 0 auto;
+    }
+}
+
+/* Breakpoint for Tablets (max-width: 991px) */
+@media (max-width: 991px) {
+    /* Navigation adjustments for collapsed Bootstrap menu */
+    .navbar-collapse {
+        background-color: #ffffff;
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        margin-top: 10px;
+    }
+    .clrwhite li {
+        padding: 8px 0 !important;
+        justify-content: center;
+    }
+}
+
+/* Breakpoint for Portrait Tablets / Small Screens (max-width: 768px) */
+@media (max-width: 768px) {
+    /* Global layout adjustments */
+    .home, .about, .skills1, .contactsec {
+        height: auto !important;
+        min-height: 100vh;
+    }
+    
+    /* Home Section stacking */
+    .asideall {
+        flex-direction: column-reverse;
+        height: auto !important;
+        min-height: 100vh;
+        padding-top: 80px;
+    }
+    .asidelft {
+        width: 100% !important;
+        height: auto !important;
+        padding: 40px 20px !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .asideryt {
+        width: 100% !important;
+        height: auto !important;
+        padding: 40px 20px 20px 20px !important;
+    }
+    .content1 {
+        line-height: 1.4 !important;
+        text-align: center;
+    }
+    .txt1 {
+        font-size: 38px !important;
+        margin-bottom: 10px !important;
+    }
+    .txt2 {
+        font-size: 24px !important;
+        margin-bottom: 15px !important;
+    }
+    .para1 {
+        font-size: 16px !important;
+        line-height: 24px !important;
+        margin-bottom: 25px !important;
+    }
+    .iconspair {
+        justify-content: center;
+        height: auto !important;
+        margin-top: 15px !important;
+    }
+    .circle {
+        width: 260px !important;
+        height: 260px !important;
+        margin: 0 auto;
+    }
+    
+    /* About Section stacking */
+    .aboutmain {
+        flex-direction: column;
+        height: auto !important;
+    }
+    .aboutlft {
+        width: 100% !important;
+        height: auto !important;
+        padding: 60px 20px 40px 20px !important;
+    }
+    .aboutryt {
+        width: 100% !important;
+        height: auto !important;
+        padding: 40px 20px !important;
+        min-height: 380px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .oval {
+        width: 240px !important;
+        height: 240px !important;
+        top: 20px !important;
+        margin: 0 auto;
+    }
+    .img22 {
+        width: 320px !important;
+        height: 350px !important;
+        bottom: 0px !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+    }
+    
+    /* About Skills Percentage layout */
+    .leftbox1 {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    .bothtxt {
+        width: 68% !important; /* Make bar narrower to give room for skill name on mobile */
+    }
+    .htmlogtxt {
+        white-space: nowrap;
+        font-size: 14px !important;
+        top: 16px !important;
+        right: 15px !important;
+    }
+    
+    /* Projects Section stacking */
+    .skills1 {
+        padding-bottom: 40px !important;
+    }
+    .ovrsec {
+        flex-direction: column !important;
+        height: auto !important;
+        gap: 30px;
+        padding: 0 20px !important;
+    }
+    .lftp, .midp, .rytp {
+        width: 100% !important;
+        height: auto !important;
+        padding: 0 !important;
+    }
+    .box1 {
+        height: auto !important;
+        padding-bottom: 15px;
+    }
+    .img1div, .img2div, .img3div {
+        height: 220px !important; /* Constant beautiful height */
+    }
+    
+    /* Tools Section adjustments */
+    .toolsec {
+        height: auto !important;
+        padding: 60px 20px !important;
+    }
+    .alllogos {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 15px !important;
+        padding: 10px !important;
+        height: auto !important;
+    }
+    .card {
+        max-width: 100% !important;
+        width: 100% !important;
+        height: 150px !important;
+    }
+    
+    /* Contact Section stacking */
+    .contactsec {
+        height: auto !important;
+        padding-bottom: 60px !important;
+    }
+    .topseccontact {
+        padding-top: 60px !important;
+    }
+    .ovrform {
+        flex-direction: column !important;
+        height: auto !important;
+        margin-top: 50px !important;
+        padding: 20px !important;
+        gap: 40px;
+    }
+    .lftform, .rytform {
+        width: 100% !important;
+        height: auto !important;
+    }
+    .txtname {
+        font-size: 32px !important;
+        text-align: center;
+    }
+    .ptex {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+    .grp1 {
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+    .alliswell {
+        text-align: center;
+    }
+    .iconspairnew {
+        justify-content: center;
+        height: auto !important;
+        margin-top: 15px !important;
+    }
+    .form-title {
+        font-size: 28px !important;
+        text-align: center;
+    }
+}
+
+/* Breakpoint for Mobile Phones (max-width: 576px) */
+@media (max-width: 576px) {
+    /* Home Adjustments */
+    .txt1 {
+        font-size: 32px !important;
+    }
+    .txt2 {
+        font-size: 20px !important;
+    }
+    .btn1, .btn2 {
+        padding: 10px 20px !important;
+        font-size: 14px;
+    }
+    .btn2 {
+        margin-left: 8px !important;
+    }
+    
+    /* About Skills header */
+    .bottomdiv {
+        width: 100% !important;
+    }
+    .dummytxt {
+        padding: 6px 12px !important;
+        font-size: 11px;
+    }
+    .bothtxt {
+        width: 52% !important; /* Even narrower for tiny screens */
+    }
+    .htmlogtxt {
+        font-size: 13px !important;
+    }
+    
+    /* Contact Form Stacking */
+    .top-row {
+        grid-template-columns: 1fr !important;
+        gap: 0px !important;
+    }
+}
+
+/* Breakpoint for Tiny Devices (max-width: 360px) */
+@media (max-width: 360px) {
+    .circle {
+        width: 220px !important;
+        height: 220px !important;
+    }
+    .alllogos {
+        grid-template-columns: 1fr !important;
+    }
+    .dummytxt {
+        font-size: 9px;
+        padding: 4px 8px !important;
+    }
+    .bothtxt {
+        width: 42% !important; /* Even narrower for extremely narrow screens */
+    }
 }
